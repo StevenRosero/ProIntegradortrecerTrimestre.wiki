@@ -1,0 +1,12 @@
+# Integra APP
+### Esta aplicación está dirigida a facilitar la gestión de los proyectos Integradores de la Universidad Europea de Madrid.
+Los proyectos integradores de los Ciclos Formativos que se imparten en la universidad son muy diversos y con el tiempo ha surgido la necesidad de tener una memoria histórica adecuada. La aplicación está dirigida principalmente a la consulta de los proyectos, pero también permite realizar operaciones de Alta, Baja y Modificación a usuarios con privilegios.
+
+
+## OBJETIVOS DE LA APLICACIÓN
+* Ofrecer una experiencia de usuario sencilla y amigable.
+* Facilitar la consulta de proyectos mediante filtros al alcance de un simple click.
+* Permitir el alta de Alumnos, Ciclos Formativos y Proyectos integradores.
+* Ser flexible ante futuras actualizaciones.
+* Mantener una sólida integridad en los datos.
+* Utilizar un sistema de bases de datos SQL que facilite migraciones o cambios posteriores.
