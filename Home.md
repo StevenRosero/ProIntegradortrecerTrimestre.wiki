@@ -13,4 +13,4 @@ Los proyectos integradores de los Ciclos Formativos que se imparten en la univer
 * Utilizar un sistema de bases de datos SQL que facilite migraciones o cambios posteriores.
 
 ***
-### Consulta las 
+### Consulta las [características técnicas.](https://github.com/StevenRosero/ProIntegradortrecerTrimestre/wiki/Caracter%C3%ADsticas-T%C3%A9cnicas)
