@@ -17,4 +17,4 @@ Los proyectos integradores de los Ciclos Formativos que se imparten en la univer
 
 ### Consulta la [guía para el usuario](https://github.com/StevenRosero/ProIntegradortrecerTrimestre/wiki/Guia-Para-el-Usuario).
 
-### Y para todo lo demas... [¡Contacta Con Nosotros!](https://github.com/StevenRosero/ProIntegradortrecerTrimestre/wiki/Guia-Para-el-Usuario)
+### Y para todo lo demas... [¡Contacta Con Nosotros!](https://github.com/StevenRosero/ProIntegradortrecerTrimestre/wiki/Contacta-con-Nosotros)
