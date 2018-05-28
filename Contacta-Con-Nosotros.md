@@ -7,3 +7,4 @@ Somos 3 personas los que hemos desarrollado esta aplicación:
 * Steven Romero : steven.ros.cap@gmail.com
 * Jincheng Weng : jinchenweng97@gmail.com
 
+* Direccion de Universidad Europea : Av. de Fernando Alonso, 28108 Alcobendas, Madrid.
