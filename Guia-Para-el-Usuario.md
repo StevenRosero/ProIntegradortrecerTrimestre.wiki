@@ -15,7 +15,21 @@
 ![](https://user-images.githubusercontent.com/33683192/40711057-82aac4ca-63fa-11e8-85bf-38ac90e5d2b8.png)
 ![](https://user-images.githubusercontent.com/33683192/40711075-8e8b1b0a-63fa-11e8-9ff2-20728f293947.png)
 #
+### -Este es la ventana de alta Proyecto
 ![](https://user-images.githubusercontent.com/33683192/40712659-7eed3ee0-63fe-11e8-8d34-0a1c1cb11d9e.png)
-![]()
-![]()
-![]()
+### -Este es la ventana de baja Proyecto
+![](https://user-images.githubusercontent.com/33683192/40712878-0c977986-63ff-11e8-8539-e5c1df89d567.png)
+### -Este es la ventana de modificar Proyecto
+![](https://user-images.githubusercontent.com/33683192/40712914-1df05f4a-63ff-11e8-8f84-0b54d1288388.png)
+### -Este es la ventana de alta alumnos
+![](https://user-images.githubusercontent.com/33683192/40712948-2e7b4758-63ff-11e8-8c4b-1af8e602ef0b.png)
+### -Este es la ventana de baja alumnos
+![](https://user-images.githubusercontent.com/33683192/40712987-3fd0ef76-63ff-11e8-8445-3c32d9a7d9b4.png)
+### -Este es la ventana de modificar alumnos
+![](https://user-images.githubusercontent.com/33683192/40713059-73fd4510-63ff-11e8-9204-60c78afcd257.png)
+### -Este es la ventana de alta ciclos
+![](https://user-images.githubusercontent.com/33683192/40713078-83c7b8fe-63ff-11e8-8186-665693c3e1c8.png)
+### -Este es la ventana de baja ciclos
+![](https://user-images.githubusercontent.com/33683192/40713097-8f9a461a-63ff-11e8-97f3-ed7c7ed3ddde.png)
+### -Este es la ventana de modificar ciclos
+![](https://user-images.githubusercontent.com/33683192/40713123-9d2fff5e-63ff-11e8-88f5-06ad6b888860.png)
