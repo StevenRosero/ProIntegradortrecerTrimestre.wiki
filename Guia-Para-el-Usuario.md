@@ -1,5 +1,5 @@
 # Guia Para el Usuario
-### !!!!sin ser Administrador solo puede consultar Proyectos, Alumnos, Ciclos.!!!!
+### !!!!sin ser Administrador solo puede consultar Proyectos.!!!!
 ### !!!!para ser Administrador sigue los siguiente pasos!!!!
 #
 #
